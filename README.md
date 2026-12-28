@@ -8,11 +8,7 @@ The system simulates patient sensors that publish vital signs through DDS. A cen
 
 ## Architecture
 
-Sensors → Central Server → Healthcare Providers
-
-                         ↓
-
-                 CSV Storage and Alerts
+Sensors → Central Server → Healthcare Providers → CSV Storage and Alerts
 
 ## Features
 
